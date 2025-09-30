@@ -1,0 +1,8 @@
+pandas
+matplotlib
+seaborn
+plotly
+folium
+dash
+scikit-learn
+sqlite3
